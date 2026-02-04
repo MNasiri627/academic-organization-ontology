@@ -1,0 +1,760 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/mohammadnasiri/ontologies/2026/0/untitled-ontology-9/"
+     xml:base="http://www.semanticweb.org/mohammadnasiri/ontologies/2026/0/untitled-ontology-9/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:academic-organization="http://www.example.org/ontologies/academic-organization#">
+    <owl:Ontology rdf:about="http://www.example.org/ontologies/academic-organization"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#departmentOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.example.org/ontologies/academic-organization#departmentOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <owl:inverseOf rdf:resource="http://www.example.org/ontologies/academic-organization#hasDepartment"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#enrolledIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.example.org/ontologies/academic-organization#enrolledIn">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <owl:inverseOf rdf:resource="http://www.example.org/ontologies/academic-organization#enrolls"/>
+        <rdfs:domain rdf:resource="http://www.example.org/ontologies/academic-organization#Student"/>
+        <rdfs:range rdf:resource="http://www.example.org/ontologies/academic-organization#Course"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#enrollmentCourse -->
+
+    <owl:ObjectProperty rdf:about="http://www.example.org/ontologies/academic-organization#enrollmentCourse">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.example.org/ontologies/academic-organization#Enrollment"/>
+        <rdfs:range rdf:resource="http://www.example.org/ontologies/academic-organization#Course"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#enrollmentProgram -->
+
+    <owl:ObjectProperty rdf:about="http://www.example.org/ontologies/academic-organization#enrollmentProgram">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.example.org/ontologies/academic-organization#Enrollment"/>
+        <rdfs:range rdf:resource="http://www.example.org/ontologies/academic-organization#AcademicProgram"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#enrollmentTerm -->
+
+    <owl:ObjectProperty rdf:about="http://www.example.org/ontologies/academic-organization#enrollmentTerm">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.example.org/ontologies/academic-organization#Enrollment"/>
+        <rdfs:range rdf:resource="http://www.example.org/ontologies/academic-organization#AcademicTerm"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#enrolls -->
+
+    <owl:ObjectProperty rdf:about="http://www.example.org/ontologies/academic-organization#enrolls">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#hasAdvisor -->
+
+    <owl:ObjectProperty rdf:about="http://www.example.org/ontologies/academic-organization#hasAdvisor">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.example.org/ontologies/academic-organization#Student"/>
+        <rdfs:range rdf:resource="http://www.example.org/ontologies/academic-organization#Professor"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#hasDepartment -->
+
+    <owl:ObjectProperty rdf:about="http://www.example.org/ontologies/academic-organization#hasDepartment">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.example.org/ontologies/academic-organization#University"/>
+        <rdfs:range rdf:resource="http://www.example.org/ontologies/academic-organization#Department"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#hasEnrollment -->
+
+    <owl:ObjectProperty rdf:about="http://www.example.org/ontologies/academic-organization#hasEnrollment">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.example.org/ontologies/academic-organization#Student"/>
+        <rdfs:range rdf:resource="http://www.example.org/ontologies/academic-organization#Enrollment"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#hasUnit -->
+
+    <owl:ObjectProperty rdf:about="http://www.example.org/ontologies/academic-organization#hasUnit">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.example.org/ontologies/academic-organization#AcademicOrganization"/>
+        <rdfs:range rdf:resource="http://www.example.org/ontologies/academic-organization#AcademicUnit"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#offeredByDepartment -->
+
+    <owl:ObjectProperty rdf:about="http://www.example.org/ontologies/academic-organization#offeredByDepartment">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <owl:inverseOf rdf:resource="http://www.example.org/ontologies/academic-organization#offersCourse"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#offersCourse -->
+
+    <owl:ObjectProperty rdf:about="http://www.example.org/ontologies/academic-organization#offersCourse">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.example.org/ontologies/academic-organization#Department"/>
+        <rdfs:range rdf:resource="http://www.example.org/ontologies/academic-organization#Course"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#offersProgram -->
+
+    <owl:ObjectProperty rdf:about="http://www.example.org/ontologies/academic-organization#offersProgram">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.example.org/ontologies/academic-organization#AcademicUnit"/>
+        <rdfs:range rdf:resource="http://www.example.org/ontologies/academic-organization#AcademicProgram"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#partOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.example.org/ontologies/academic-organization#partOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.example.org/ontologies/academic-organization#AcademicUnit"/>
+        <rdfs:range rdf:resource="http://www.example.org/ontologies/academic-organization#AcademicOrganization"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#partOfProgram -->
+
+    <owl:ObjectProperty rdf:about="http://www.example.org/ontologies/academic-organization#partOfProgram">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.example.org/ontologies/academic-organization#Course"/>
+        <rdfs:range rdf:resource="http://www.example.org/ontologies/academic-organization#AcademicProgram"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#taughtBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.example.org/ontologies/academic-organization#taughtBy">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <owl:inverseOf rdf:resource="http://www.example.org/ontologies/academic-organization#teaches"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#teaches -->
+
+    <owl:ObjectProperty rdf:about="http://www.example.org/ontologies/academic-organization#teaches">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.example.org/ontologies/academic-organization#Professor"/>
+        <rdfs:range rdf:resource="http://www.example.org/ontologies/academic-organization#Course"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#AcademicOrganization -->
+
+    <owl:Class rdf:about="http://www.example.org/ontologies/academic-organization#AcademicOrganization"/>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#AcademicProgram -->
+
+    <owl:Class rdf:about="http://www.example.org/ontologies/academic-organization#AcademicProgram"/>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#AcademicTerm -->
+
+    <owl:Class rdf:about="http://www.example.org/ontologies/academic-organization#AcademicTerm"/>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#AcademicUnit -->
+
+    <owl:Class rdf:about="http://www.example.org/ontologies/academic-organization#AcademicUnit"/>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#AcademicYear -->
+
+    <owl:Class rdf:about="http://www.example.org/ontologies/academic-organization#AcademicYear">
+        <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/academic-organization#AcademicTerm"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#ActiveStudent -->
+
+    <owl:Class rdf:about="http://www.example.org/ontologies/academic-organization#ActiveStudent">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.example.org/ontologies/academic-organization#Student"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.example.org/ontologies/academic-organization#hasEnrollment"/>
+                        <owl:someValuesFrom rdf:resource="http://www.example.org/ontologies/academic-organization#Enrollment"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/academic-organization#Student"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#Administrator -->
+
+    <owl:Class rdf:about="http://www.example.org/ontologies/academic-organization#Administrator">
+        <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/academic-organization#Staff"/>
+        <owl:disjointWith rdf:resource="http://www.example.org/ontologies/academic-organization#Professor"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#BachelorProgram -->
+
+    <owl:Class rdf:about="http://www.example.org/ontologies/academic-organization#BachelorProgram">
+        <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/academic-organization#AcademicProgram"/>
+        <owl:disjointWith rdf:resource="http://www.example.org/ontologies/academic-organization#MasterProgram"/>
+        <owl:disjointWith rdf:resource="http://www.example.org/ontologies/academic-organization#PhDProgram"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#CSStudent -->
+
+    <owl:Class rdf:about="http://www.example.org/ontologies/academic-organization#CSStudent">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.example.org/ontologies/academic-organization#Student"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.example.org/ontologies/academic-organization#hasEnrollment"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:intersectionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://www.example.org/ontologies/academic-organization#Enrollment"/>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://www.example.org/ontologies/academic-organization#enrollmentCourse"/>
+                                        <owl:someValuesFrom>
+                                            <owl:Class>
+                                                <owl:intersectionOf rdf:parseType="Collection">
+                                                    <rdf:Description rdf:about="http://www.example.org/ontologies/academic-organization#Course"/>
+                                                    <owl:Restriction>
+                                                        <owl:onProperty rdf:resource="http://www.example.org/ontologies/academic-organization#offeredByDepartment"/>
+                                                        <owl:hasValue rdf:resource="http://www.example.org/ontologies/academic-organization#csDept"/>
+                                                    </owl:Restriction>
+                                                </owl:intersectionOf>
+                                            </owl:Class>
+                                        </owl:someValuesFrom>
+                                    </owl:Restriction>
+                                </owl:intersectionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/academic-organization#Student"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#Course -->
+
+    <owl:Class rdf:about="http://www.example.org/ontologies/academic-organization#Course"/>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#Department -->
+
+    <owl:Class rdf:about="http://www.example.org/ontologies/academic-organization#Department">
+        <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/academic-organization#AcademicUnit"/>
+        <owl:disjointWith rdf:resource="http://www.example.org/ontologies/academic-organization#University"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#Enrollment -->
+
+    <owl:Class rdf:about="http://www.example.org/ontologies/academic-organization#Enrollment">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.example.org/ontologies/academic-organization#enrollmentCourse"/>
+                        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                        <owl:onClass rdf:resource="http://www.example.org/ontologies/academic-organization#Course"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.example.org/ontologies/academic-organization#enrollmentTerm"/>
+                        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                        <owl:onClass rdf:resource="http://www.example.org/ontologies/academic-organization#AcademicTerm"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#FallStudent -->
+
+    <owl:Class rdf:about="http://www.example.org/ontologies/academic-organization#FallStudent">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.example.org/ontologies/academic-organization#Student"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.example.org/ontologies/academic-organization#hasEnrollment"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:intersectionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://www.example.org/ontologies/academic-organization#Enrollment"/>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://www.example.org/ontologies/academic-organization#enrollmentTerm"/>
+                                        <owl:hasValue rdf:resource="http://www.example.org/ontologies/academic-organization#fall2026"/>
+                                    </owl:Restriction>
+                                </owl:intersectionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/academic-organization#Student"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#GraduateProgram -->
+
+    <owl:Class rdf:about="http://www.example.org/ontologies/academic-organization#GraduateProgram">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.example.org/ontologies/academic-organization#MasterProgram"/>
+                    <rdf:Description rdf:about="http://www.example.org/ontologies/academic-organization#PhDProgram"/>
+                </owl:unionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/academic-organization#AcademicProgram"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#MasterProgram -->
+
+    <owl:Class rdf:about="http://www.example.org/ontologies/academic-organization#MasterProgram">
+        <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/academic-organization#AcademicProgram"/>
+        <owl:disjointWith rdf:resource="http://www.example.org/ontologies/academic-organization#PhDProgram"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#OverloadedProfessor -->
+
+    <owl:Class rdf:about="http://www.example.org/ontologies/academic-organization#OverloadedProfessor">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.example.org/ontologies/academic-organization#Professor"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.example.org/ontologies/academic-organization#teaches"/>
+                        <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</owl:minQualifiedCardinality>
+                        <owl:onClass rdf:resource="http://www.example.org/ontologies/academic-organization#Course"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/academic-organization#Professor"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#Person -->
+
+    <owl:Class rdf:about="http://www.example.org/ontologies/academic-organization#Person"/>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#PhDProgram -->
+
+    <owl:Class rdf:about="http://www.example.org/ontologies/academic-organization#PhDProgram">
+        <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/academic-organization#AcademicProgram"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#Professor -->
+
+    <owl:Class rdf:about="http://www.example.org/ontologies/academic-organization#Professor">
+        <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/academic-organization#Staff"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#Semester -->
+
+    <owl:Class rdf:about="http://www.example.org/ontologies/academic-organization#Semester">
+        <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/academic-organization#AcademicTerm"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#Staff -->
+
+    <owl:Class rdf:about="http://www.example.org/ontologies/academic-organization#Staff">
+        <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/academic-organization#Person"/>
+        <owl:disjointWith rdf:resource="http://www.example.org/ontologies/academic-organization#Student"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#Student -->
+
+    <owl:Class rdf:about="http://www.example.org/ontologies/academic-organization#Student">
+        <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/academic-organization#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#TeachingDepartment -->
+
+    <owl:Class rdf:about="http://www.example.org/ontologies/academic-organization#TeachingDepartment">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.example.org/ontologies/academic-organization#Department"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.example.org/ontologies/academic-organization#offersCourse"/>
+                        <owl:someValuesFrom rdf:resource="http://www.example.org/ontologies/academic-organization#Course"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/academic-organization#Department"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#TeachingProfessor -->
+
+    <owl:Class rdf:about="http://www.example.org/ontologies/academic-organization#TeachingProfessor">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.example.org/ontologies/academic-organization#Professor"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.example.org/ontologies/academic-organization#teaches"/>
+                        <owl:someValuesFrom rdf:resource="http://www.example.org/ontologies/academic-organization#Course"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/academic-organization#Professor"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#UndergraduateStudent -->
+
+    <owl:Class rdf:about="http://www.example.org/ontologies/academic-organization#UndergraduateStudent">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.example.org/ontologies/academic-organization#Student"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.example.org/ontologies/academic-organization#enrolledIn"/>
+                        <owl:someValuesFrom rdf:resource="http://www.example.org/ontologies/academic-organization#Course"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.example.org/ontologies/academic-organization#Student"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.example.org/ontologies/academic-organization#hasEnrollment"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:intersectionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://www.example.org/ontologies/academic-organization#Enrollment"/>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://www.example.org/ontologies/academic-organization#enrollmentProgram"/>
+                                        <owl:someValuesFrom rdf:resource="http://www.example.org/ontologies/academic-organization#BachelorProgram"/>
+                                    </owl:Restriction>
+                                </owl:intersectionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/academic-organization#Student"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#University -->
+
+    <owl:Class rdf:about="http://www.example.org/ontologies/academic-organization#University">
+        <rdfs:subClassOf rdf:resource="http://www.example.org/ontologies/academic-organization#AcademicUnit"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#adminLuca -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.org/ontologies/academic-organization#adminLuca">
+        <rdf:type rdf:resource="http://www.example.org/ontologies/academic-organization#Administrator"/>
+        <academic-organization:partOf rdf:resource="http://www.example.org/ontologies/academic-organization#uni1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#ai102 -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.org/ontologies/academic-organization#ai102">
+        <rdf:type rdf:resource="http://www.example.org/ontologies/academic-organization#Course"/>
+        <owl:differentFrom rdf:resource="http://www.example.org/ontologies/academic-organization#kr101"/>
+        <owl:differentFrom rdf:resource="http://www.example.org/ontologies/academic-organization#ml103"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#bachelorProg1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.org/ontologies/academic-organization#bachelorProg1">
+        <rdf:type rdf:resource="http://www.example.org/ontologies/academic-organization#BachelorProgram"/>
+        <academic-organization:offeredByDepartment rdf:resource="http://www.example.org/ontologies/academic-organization#csDept"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#csBachelor -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.org/ontologies/academic-organization#csBachelor">
+        <rdf:type rdf:resource="http://www.example.org/ontologies/academic-organization#BachelorProgram"/>
+        <academic-organization:offeredByDepartment rdf:resource="http://www.example.org/ontologies/academic-organization#csDept"/>
+        <academic-organization:partOfProgram rdf:resource="http://www.example.org/ontologies/academic-organization#bachelorProg1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#csDept -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.org/ontologies/academic-organization#csDept">
+        <rdf:type rdf:resource="http://www.example.org/ontologies/academic-organization#Department"/>
+        <academic-organization:departmentOf rdf:resource="http://www.example.org/ontologies/academic-organization#uni1"/>
+        <academic-organization:offersCourse rdf:resource="http://www.example.org/ontologies/academic-organization#ai102"/>
+        <academic-organization:offersCourse rdf:resource="http://www.example.org/ontologies/academic-organization#kr101"/>
+        <academic-organization:offersCourse rdf:resource="http://www.example.org/ontologies/academic-organization#ml103"/>
+        <academic-organization:offersProgram rdf:resource="http://www.example.org/ontologies/academic-organization#bachelorProg1"/>
+        <academic-organization:offersProgram rdf:resource="http://www.example.org/ontologies/academic-organization#masterProg1"/>
+        <academic-organization:partOf rdf:resource="http://www.example.org/ontologies/academic-organization#uni1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#enr1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.org/ontologies/academic-organization#enr1">
+        <rdf:type rdf:resource="http://www.example.org/ontologies/academic-organization#Enrollment"/>
+        <academic-organization:enrollmentCourse rdf:resource="http://www.example.org/ontologies/academic-organization#kr101"/>
+        <academic-organization:enrollmentProgram rdf:resource="http://www.example.org/ontologies/academic-organization#csBachelor"/>
+        <academic-organization:enrollmentTerm rdf:resource="http://www.example.org/ontologies/academic-organization#fall2026"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#enr2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.org/ontologies/academic-organization#enr2">
+        <rdf:type rdf:resource="http://www.example.org/ontologies/academic-organization#Enrollment"/>
+        <academic-organization:enrollmentCourse rdf:resource="http://www.example.org/ontologies/academic-organization#kr101"/>
+        <academic-organization:enrollmentProgram rdf:resource="http://www.example.org/ontologies/academic-organization#masterProg1"/>
+        <academic-organization:enrollmentTerm rdf:resource="http://www.example.org/ontologies/academic-organization#fall2026"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#enr3 -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.org/ontologies/academic-organization#enr3">
+        <rdf:type rdf:resource="http://www.example.org/ontologies/academic-organization#Enrollment"/>
+        <academic-organization:enrollmentCourse rdf:resource="http://www.example.org/ontologies/academic-organization#kr101"/>
+        <academic-organization:enrollmentProgram rdf:resource="http://www.example.org/ontologies/academic-organization#bachelorProg1"/>
+        <academic-organization:enrollmentTerm rdf:resource="http://www.example.org/ontologies/academic-organization#fall2026"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#fall2026 -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.org/ontologies/academic-organization#fall2026">
+        <rdf:type rdf:resource="http://www.example.org/ontologies/academic-organization#Semester"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#kr101 -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.org/ontologies/academic-organization#kr101">
+        <rdf:type rdf:resource="http://www.example.org/ontologies/academic-organization#Course"/>
+        <owl:differentFrom rdf:resource="http://www.example.org/ontologies/academic-organization#ml103"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#masterProg1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.org/ontologies/academic-organization#masterProg1">
+        <rdf:type rdf:resource="http://www.example.org/ontologies/academic-organization#MasterProgram"/>
+        <academic-organization:offeredByDepartment rdf:resource="http://www.example.org/ontologies/academic-organization#csDept"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#ml103 -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.org/ontologies/academic-organization#ml103">
+        <rdf:type rdf:resource="http://www.example.org/ontologies/academic-organization#Course"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#org1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.org/ontologies/academic-organization#org1">
+        <rdf:type rdf:resource="http://www.example.org/ontologies/academic-organization#AcademicOrganization"/>
+        <academic-organization:hasUnit rdf:resource="http://www.example.org/ontologies/academic-organization#uni1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#profBianchi -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.org/ontologies/academic-organization#profBianchi">
+        <rdf:type rdf:resource="http://www.example.org/ontologies/academic-organization#Professor"/>
+        <academic-organization:teaches rdf:resource="http://www.example.org/ontologies/academic-organization#ai102"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#profRossi -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.org/ontologies/academic-organization#profRossi">
+        <rdf:type rdf:resource="http://www.example.org/ontologies/academic-organization#Professor"/>
+        <academic-organization:teaches rdf:resource="http://www.example.org/ontologies/academic-organization#ai102"/>
+        <academic-organization:teaches rdf:resource="http://www.example.org/ontologies/academic-organization#kr101"/>
+        <academic-organization:teaches rdf:resource="http://www.example.org/ontologies/academic-organization#ml103"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#studentAnna -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.org/ontologies/academic-organization#studentAnna">
+        <rdf:type rdf:resource="http://www.example.org/ontologies/academic-organization#Student"/>
+        <academic-organization:enrolledIn rdf:resource="http://www.example.org/ontologies/academic-organization#kr101"/>
+        <academic-organization:hasAdvisor rdf:resource="http://www.example.org/ontologies/academic-organization#profBianchi"/>
+        <academic-organization:hasEnrollment rdf:resource="http://www.example.org/ontologies/academic-organization#enr1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#studentLuca -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.org/ontologies/academic-organization#studentLuca">
+        <rdf:type rdf:resource="http://www.example.org/ontologies/academic-organization#Student"/>
+        <academic-organization:hasEnrollment rdf:resource="http://www.example.org/ontologies/academic-organization#enr3"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#studentMarco -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.org/ontologies/academic-organization#studentMarco">
+        <rdf:type rdf:resource="http://www.example.org/ontologies/academic-organization#Student"/>
+        <academic-organization:hasEnrollment rdf:resource="http://www.example.org/ontologies/academic-organization#enr2"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.example.org/ontologies/academic-organization#uni1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.example.org/ontologies/academic-organization#uni1">
+        <rdf:type rdf:resource="http://www.example.org/ontologies/academic-organization#University"/>
+        <academic-organization:hasDepartment rdf:resource="http://www.example.org/ontologies/academic-organization#csDept"/>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
